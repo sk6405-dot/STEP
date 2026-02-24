@@ -1,12 +1,16 @@
-/**
- * @author YourName
- * @version 1.0
- * UC1 - Print OOPS to console
- */
-
-public class OOPSBannerApp {
+public class BannerApp {
 
     public static void main(String[] args) {
-        System.out.println("OOPS");
+
+        System.out.println("    *       *     **       ***  ");
+        System.out.println("  *   *   *   *   *    *   **       ");
+        System.out.println(" *     * *     *  *     * **        ");
+        System.out.println(" *     * *     *  *    *   **       ");
+        System.out.println(" *     * *     *  **      *     ");
+        System.out.println(" *     * *     *  *             *   ");
+        System.out.println(" *     * *     *  *              *  ");
+        System.out.println("  *   *   *   *   *             *   ");
+        System.out.println("    *       *     *         **    ");
+
     }
 }
